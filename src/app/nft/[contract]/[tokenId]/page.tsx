@@ -169,17 +169,28 @@ export default async function NftPage({ params }: PageProps) {
           Create your own NFT
         </a>
 
-        <p className="text-center text-xs text-gray-400">
-          Built on{" "}
-          <a
-            href="https://starknet.io"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline hover:text-gray-600"
-          >
-            Starknet
-          </a>
-        </p>
+        <div className="text-center text-xs text-gray-400 space-y-1">
+          <p>
+            <a
+              href="https://github.com/haycarlitos/freeNFT"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-gray-600"
+            >
+              GitHub
+            </a>
+            {" · "}
+            <a
+              href="https://x.com/haycarlitos"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-gray-600"
+            >
+              @haycarlitos
+            </a>
+          </p>
+          <p>Built on Starknet</p>
+        </div>
       </div>
     </main>
   );
